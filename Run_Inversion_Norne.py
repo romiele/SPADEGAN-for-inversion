@@ -18,9 +18,9 @@ import numpy as np
 for condwell in [False]:
     parser = argparse.ArgumentParser()
     
-    parser.add_argument("--project_path", type=str, default='C:/Users/rmiele/Work/Inversion/SPADEGAN/')
+    parser.add_argument("--project_path", type=str, default='.../SPADEGAN/')
     parser.add_argument("--in_folder",type=str, default='/Input_Norne')
-    parser.add_argument("--outdir", type=str, default=f'C:/Users/rmiele/OneDrive - Université de Lausanne/Codes/Inversion/SPADEGAN/Save/')
+    parser.add_argument("--outdir", type=str, default=f'.../SPADEGAN/Save/')
     
     parser.add_argument("--nx",type=int, default=128)
     parser.add_argument("--ny",type=int, default=1)
@@ -39,7 +39,7 @@ for condwell in [False]:
     
     parser.add_argument("--device",type=str, default='cpu')
     parser.add_argument("--saved_state", type=str, 
-                        default='C:/Users/rmiele/OneDrive - Université de Lausanne/Codes/Modeling/SPADEGAN/Save/retrain_norne_512/200_180.pth')
+                        default='.../SPADEGAN/Save/retrain_norne_512/200_180.pth')
     parser.add_argument("--zdim", type=int, default=512, help='dimensionality of the latent')
     parser.add_argument("--ch", type=int, default=32, help='base channel of model')
     
